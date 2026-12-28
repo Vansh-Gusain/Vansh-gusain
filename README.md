@@ -1,16 +1,28 @@
-## Hi there 👋
+Hey, I'm a First-Year CSE Student 👋
 
-<!--
-**Vansh-Gusain/Vansh-gusain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+🎓 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- First-year Computer Science Engineering student.
+- Currently learning Java and Data Structures & Algorithms.
+- Strengthening my programming fundamentals with C.
+- Interested in software development and problem-solving.
+
+💻 Languages I'm Learning
+
+- C
+- Java
+- Python (upcoming)
+
+🚀 My Projects
+
+- "Student Performance & Mathematical Toolkit" (PASTE_YOUR_GITHUB_REPOSITORY_LINK_HERE) — A menu-driven C application featuring student result calculations and mathematical operations.
+
+📚 Currently Working On
+
+- Java programming
+- DSA fundamentals
+- Building practical coding projects
+
+✨ Learning, building and improving one step at a time!
